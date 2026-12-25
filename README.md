@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello there, I'm Valencia565 🙌
 
-<!--
-**Valencia565/Valencia565** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just a dev and a terminal. Systems programmer.
 
-Here are some ideas to get you started:
+> Morning, I'm a frontend engineer. Conversational Dutch. Into space. ⌨️ 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Elixir` · `C` · `C & Linux` · `TypeScript` · `Python & PyTorch` · `OCaml`
+
+### Quick intro
+
+- 🌱 Learning Arabic and English
+- 💬 Ask me about self-hosting
+- 🎯 Interested in APIs and testing
+- 🔭 Currently building a weekend experiment
+
+### Things I'm into
+
+- APIs
+- testing
+- developer tooling
+
+### Off-screen
+
+- Big on sketching
+- Usually outside when the weather cooperates
